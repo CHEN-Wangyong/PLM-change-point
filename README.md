@@ -116,4 +116,14 @@ Chen, W. and Hu, Y. (2026). *Change-Point Inference in High-Dimensional Partiall
 
 Corresponding author: Yao Hu (yhu1@gzu.edu.cn).
 
-This is a pre-publication research replication package. Confirm the redistribution license with all authors before making the repository public. No journal DOI or publication acceptance is implied.
+This is a pre-publication research replication package. No journal DOI or publication acceptance is implied.
+
+## License
+
+Copyright (c) 2026 Wangyong Chen and Yao Hu.
+
+Original materials in this repository are made available under the [Academic Research License](LICENSE) for non-commercial academic research, educational purposes, and reproducibility studies. Retain the copyright and license notices and cite the associated manuscript when using these materials in research outputs.
+
+Commercial use, commercial redistribution, and redistribution of modified versions require prior written permission from the relevant copyright holders. Third-party software and materials remain subject to their respective licenses.
+
+For permissions beyond this license, please contact the corresponding author.
