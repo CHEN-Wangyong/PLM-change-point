@@ -1,0 +1,22 @@
+# Local environments and caches
+.venv/
+venv/
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.idea/
+.vscode/
+.DS_Store
+__MACOSX/
+*.lock
+*.tmp
+*.log
+bb_cache/
+_bb_cache/
+# Fresh simulations and regenerated outputs (archived_results is tracked)
+runs/
+reproduced/
+semiparametric/results/
+comparison_horvath/outputs/
+comparison_liu/outputs/
+reproduced_fresh/

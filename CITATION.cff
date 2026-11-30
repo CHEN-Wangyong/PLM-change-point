@@ -1,0 +1,19 @@
+cff-version: 1.2.0
+message: "If you use these replication materials, please cite the associated manuscript."
+title: "Replication materials for Change-Point Inference in High-Dimensional Partially Linear Models with Nonstationary Nuisance Components"
+authors:
+  - family-names: Chen
+    given-names: Wangyong
+  - family-names: Hu
+    given-names: Yao
+version: "0.1.0"
+type: software
+preferred-citation:
+  type: manuscript
+  title: "Change-Point Inference in High-Dimensional Partially Linear Models with Nonstationary Nuisance Components"
+  authors:
+    - family-names: Chen
+      given-names: Wangyong
+    - family-names: Hu
+      given-names: Yao
+  year: 2026

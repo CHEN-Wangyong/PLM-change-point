@@ -1,0 +1,17 @@
+{
+  "n": 300,
+  "p": 100,
+  "tau0": 0.5,
+  "spatial_rho": 0.3,
+  "seedbase": 20261115,
+  "bb_reps": 10000,
+  "bb_grid": 1000,
+  "bb_seed": 8102024,
+  "alpha": 0.05,
+  "kappa": 0.35,
+  "h": 1,
+  "lasso_factor": 2,
+  "lasso_folds": 10,
+  "Bboot": 500,
+  "dgp_id": "stationary_Gaussian_AR1_linear_v2"
+}

@@ -1,0 +1,34 @@
+{
+  "version": "liu-paper3-v4-stage3-1",
+  "method_version": "stage2-2026-11-16-v1",
+  "n": 300,
+  "p": 100,
+  "rhos": [
+    0.0,
+    0.35,
+    0.6
+  ],
+  "Cs": [
+    0.0,
+    2.0,
+    3.0,
+    4.0,
+    5.0,
+    6.0,
+    7.0,
+    8.0
+  ],
+  "reps": 500,
+  "seedbase": 20261115,
+  "B": 100,
+  "alpha": 0.05,
+  "trim": 0.15,
+  "scan_step": 1,
+  "c_node": 1.0,
+  "c_seg": 1.0,
+  "tau0": 0.5,
+  "spatial_rho": 0.3,
+  "dgp_id": "stationary_Gaussian_AR1_linear_v2",
+  "common_dgp_sha256": "2a8bb2095d0966840e87323cbeeb2f628f03d83f2ac01f8292285e7d907ef3ce",
+  "liu_core_sha256": "a2f15d2aff6990defdc8f678dbdb145b8537fd29bf49f0f9a2553fe6e5a01c3a"
+}
